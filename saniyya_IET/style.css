@@ -1,0 +1,20 @@
+style.css
+h3{
+    color:midnightblue;
+    background-color: lemonchiffon;
+    border: 3px ;
+    border-color: skyblue;
+}
+
+table,th,td{
+ border: 1px solid rgb(46, 116, 13);
+ border-spacing: 0ch;
+
+}
+.itbody
+{
+    background-color: rgb(228, 202, 206);
+    border: 5px dashed;
+    margin: 40px;
+    padding-left:30 px;
+}
